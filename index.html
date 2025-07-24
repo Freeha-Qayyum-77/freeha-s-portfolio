@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Freeha's Portfolio</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Glacial+Indifference:wght@400;700&family=Dancing+Script:wght@700&display=swap"
+    rel="stylesheet">
+  <!-- Playfair Display -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Glacial Indifference (via CDN) -->
+  <link href="https://fonts.cdnfonts.com/css/glacial-indifference-2" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="subtitle">
+      Graphic Design • UI/UX Design • Frontend Developer
+    </div>
+    <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <section id="home" class="hero">
+
+    <div class="hero-left">
+      <img src="./Assets/pg1 Arrow.svg" alt="Arrow" class="arrow">
+      <h1 class="gistesy">Freeha’s</h1>
+      <img src="./Assets/pg1 my pic.svg" alt="Freeha" class="hero-img">
+      <h2 class="portfolio-title">PORTFOLIO</h2>
+    </div>
+
+  </section>
+
+
+  <!-- HTML: About Section -->
+  <section id="about" class="about-section">
+    <img src="./Assets/pg2 bricks.png" alt="Brick" class="brick-deco" />
+
+    <div class="about-container">
+
+
+
+      <div class="about-text">
+        <h2 class="hello-heading">Hello!</h2>
+        <h1 class="name-heading">My Name Is <br> Freeha Qayyum.</h1>
+        <p class="about-paragraph">
+          I’m a multi-disciplinary <strong>Graphic, UI/UX Designer, and Frontend Developer</strong> who blends clean
+          visuals with user-centered thinking. I design and develop interfaces that not only look good but feel right.
+          From Figma
+          flows to bold branding, I bring creativity, clarity, and just the right amount of sass.
+        </p>
+      </div>
+
+      <div class="about-image">
+        <img src="./Assets/About me Pic.jpg" alt="Freeha Qayyum">
+        <img src="./Assets/pg2 Doodle Heart.png" class="doodle heart">
+        <img src="./Assets/pg2 Doodle Camera.png" class="doodle camera">
+        <img src="./Assets/pg2 Doodle Ribbon.png" class="doodle ribbon">
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EXPERIENCE & EDUCATION SECTION -->
+  <section id="experience" class="edu-exp-section">
+    <img src="./Assets/pg3 corner circle.png" alt="Corner Deco" class="corner top-left" />
+
+    <div class="edu-exp-grid">
+
+      <!-- Education Block -->
+      <div class="edu-box">
+        <h2 class="section-heading">EDUCATION</h2>
+        <p class="edu-year">2023–2027</p>
+        <p class="edu-title"><strong>UET, Main Campus.</strong></p>
+        <p class="edu-subtitle">BS Computer Science</p>
+      </div>
+
+      <!-- Education Icon -->
+      <div class="icon-box">
+        <img src="./Assets/pg3 clipboard.png" alt="Clipboard" class="icon-img clipboarddoodle" />
+      </div>
+
+      <!-- Book Icon -->
+      <div class="icon-box">
+        <img src="./Assets/pg3 doodlebook.png" alt="Book Icon" class="icon-img bookhearts" />
+      </div>
+
+      <!-- Experience Block -->
+      <div class="exp-box">
+        <h2 class="section-heading">EXPERIENCE</h2>
+        <div class="exp-text">
+          <p class="exp-year">2024</p>
+          <p><strong>Matlay</strong> – <em>Internship</em></p>
+          <p class="role">Graphic Designer</p>
+        </div>
+        <div class="exp-text">
+          <p class="exp-year">2025</p>
+          <p><strong>Devartitect</strong> – <em>Remote job</em></p>
+          <p class="role">Graphic Designer</p>
+        </div>
+      </div>
+
+    </div>
+
+    <img src="./Assets/pg3 Star.png" alt="Corner Deco" class="corner bottom-right" />
+  </section>
+
+  <!-- skill page -->
+  <section id="skills" class="skills-section">
+    <!-- Top-left corner SVG -->
+    <img src="./Assets/pg4 top corner element.png" alt="" class="corner top-left" />
+
+    <div class="skills-grid">
+      <!-- SKILLS BOX -->
+      <article class="skills-box">
+        <h2 class="section-heading">SKILLS</h2>
+        <ul>
+          <li>User Flows</li>
+          <li>Prototypes</li>
+          <li>Design System</li>
+          <li>Mockups</li>
+          <li>Wireframing</li>
+          <li>Responsive Designs</li>
+        </ul>
+      </article>
+
+      <!-- TOOLS & TECHNOLOGY BOX -->
+      <article class="tech-box">
+        <h2 class="section-heading">TOOLS &amp; TECHNOLOGY</h2>
+        <ul>
+          <li>Figma</li>
+          <li>Adobe Photoshop</li>
+          <li>Illustrator</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- Bottom-right corner SVG -->
+    <img src="./Assets/pg4 bottom corner element.png" alt="" class="corner bottom-right" />
+  </section>
+
+  <!-- projects -->
+
+  <section id="projects" class="projects-section">
+    <h2 class="section-heading projects-heading">Projects</h2>
+
+    <div class="projects-grid">
+      <!-- 1. Daily Task Tracker App -->
+      <div class="project-card">
+
+        <img src="./Assets/pg 5 kokoscreen.png" alt="Daily Task Tracker App screenshot" loading="lazy">
+
+        <p class="project-title">1. Daily Task Tracker App</p>
+      </div>
+
+      <!-- 2. Blood Donation Finder & Request App -->
+      <div class="project-card">
+
+        <img src="./Assets/pg 5 bloodapp.png" alt="Blood Donation Finder & Request App screenshot" loading="lazy">
+
+        <p class="project-title">2. Blood Donation Finder &amp; Request App</p>
+      </div>
+
+      <!-- 3. Learning Management System -->
+      <div class="project-card">
+
+        <img src="./Assets/pg 5 lmsscreen.png" alt="Learning Management System dashboard screenshot" loading="lazy">
+
+        <p class="project-title">3. Learning Management System</p>
+      </div>
+
+
+  </section>
+
+  <section id="project-01" class="project-detail-section">
+    <!-- top‐left spring doodle -->
+    <!-- <img src="./Assets/pg6 spring.svg" alt="" class="decor spring top-left" /> -->
+
+    <!-- TEXT COLUMN -->
+    <div class="project-info">
+      <span class="project-number">01</span>
+      <h2 class="project-title-heading">KOKOTASKS</h2>
+      <p class="project-description">
+        I designed this <strong>daily task tracker</strong> to feel like a sweet little buddy, not just another boring
+        to-do list.
+        I started with wireframes focused on soft colors, simple layouts, and playful icons to keep things light and
+        joyful.
+        My goal was to make task management feel fun and stress free, like planning your day with a friend.
+        Every feature from adding tasks to an interactive checklist is built for ease and cuteness.
+        Because staying on track should feel like a hug, not a chore.
+      </p>
+      <a href="https://www.behance.net/gallery/230513152/Daily-Task-Tracker-App" target="_blank" rel="noopener"
+        class="btn live-link">
+        View Full Preview on Behance
+      </a>
+    </div>
+
+    <!-- IMAGE COLUMN (now a direct child of the section) -->
+    <div class="project-mocks">
+      <img src="./Assets/pg 6 mobile screens.png" alt="KokoTasks mobile screens" class="project-mock" />
+    </div>
+
+  </section>
+
+  <section id="project-02" class="project-detail-section" style="background-color: #333333;">
+    <!-- top‐left spring doodle -->
+    <!-- <img src="./Assets/pg6 spring.svg" alt="" class="decor spring top-left" /> -->
+
+    <!-- TEXT COLUMN -->
+    <div class="project-info">
+      <span class="project-number" style="color: #fdf6f0;">02</span>
+      <h2 class="project-title-heading" style="color: #fdf6f0;">Blood Connect</h2>
+      <p class="project-description" style="color: #fdf6f0;">
+        In medical emergencies, finding a compatible blood donor
+        nearby is often delayed due to lack of accessible, real time
+        information. This delay can be critical and may cost lives. To
+        solve this, I designed a mobile application in Figma that
+        enables users to create urgent blood requests by specifying
+        blood type, location, and urgency. The interface is clean and
+        intuitive, focusing on minimal steps for quick action. A
+        dynamic list and map view showcase nearby compatible
+        donors, making it easy to assess and navigate options. I
+        incorporated a prominent chat/contact button to facilitate
+        immediate communication. My design approach emphasized
+        speed, clarity, and accessibility ensuring that in high pressure
+        scenarios, users can act fast with confidence.
+      </p>
+
+    </div>
+
+    <!-- IMAGE COLUMN (now a direct child of the section) -->
+    <div class="project-mocks">
+      <img src="./Assets/pg 7 mobile screens.png" alt="Blood mobile screens" class="project-mock" />
+    </div>
+
+  </section>
+
+  <section id="project-03" class="project-detail-section">
+    <!-- top‐left spring doodle -->
+    <!-- <img src="./Assets/pg6 spring.svg" alt="" class="decor spring top-left" /> -->
+
+    <!-- TEXT COLUMN -->
+    <div class="project-info">
+      <span class="project-number">03</span>
+      <h2 class="project-title-heading">EduPortal</h2>
+      <p class="project-description">
+        EduPortal is a clean and interactive LMS designed
+        for students to easily track courses, assignments,
+        grades, and schedules all in one place. The
+        dashboard gives a quick overview of enrolled
+        courses, progress bars, due dates, and recent
+        activity like submissions or announcements. I
+        designed the interface with a focus on clarity,
+        usability, and real-time feedback using Figma
+        wireframes. Each section from assignments to
+        grades is built for smooth navigation and a focused
+        learning experience. The UI is minimal yet engaging,
+        with quick actions like “Submit Assignment” and
+        “View Schedule” right where users need them.
+        EduPortal combines function with thoughtful design
+        to make learning feel effortless.
+      </p>
+    </div>
+
+    <!-- IMAGE COLUMN (now a direct child of the section) -->
+    <div class="project-mocks">
+      <img src="./Assets/pg 8 web screen.png" alt="LMS" class="project-mock" />
+    </div>
+
+  </section>
+
+
+
+  <section id="graphics" class="graphics-details">
+    <div class="graphics-title">
+      <img src="./Assets/pg10-star.png" alt="star">
+      <h1 class="graphics-heading">Some Other Designs</h1>
+      <img src="./Assets/pg10-star.png" alt="star">
+    </div>
+
+    <div class="graphics-pictures">
+      <img src="./Assets/pg10-pic1.png" alt="Designs">
+      <img src="./Assets/pg10-pic2.png" alt="Designs">
+      <img src="./Assets/pg10-pic3 .png" alt="Designs">
+      <img src="./Assets/pg10-pic4.png" alt="Designs">
+      <img src="./Assets/pg10-pic5.png" alt="Designs">
+    </div>
+  </section>
+
+  <section id="thankyou" class="thankyou-section">
+    <!-- top-right scribble doodle -->
+    <img src="./Assets/pg12-scribble.svg" alt="" class="decor top-right" />
+
+    <div class="thankyou-content">
+      <!-- LEFT COLUMN: image + small doodles + contact -->
+      <div class="thank-image">
+        <img src="./Assets/pg12 mypic.png" alt="Freeha Qayyum" class="profile-pic" />
+        <!-- <img src="./Assets/pg12-stars.svg" alt="" class="decor left-stars" />
+        <img src="./Assets/pg12-star.svg" alt="" class="decor right-star" /> -->
+
+        <div class="contact-info">
+          <h3>Get in touch:</h3>
+          <a href="mailto:freehaqayyum7@gmail.com">
+            freehaqayyum7@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: heading + text -->
+      <div id="thank-you" class="thank-text">
+        <h2>Thank you</h2>
+        <p>
+          I might be a junior, but I come packed with big dreams, tiny nerves,
+          and a whole lotta passion for design. I love learning new things,
+          thinking outside the (tool)box, and adding a sprinkle of creativity
+          wherever I can! I’m always up for a challenge and never shy to bring
+          fresh, fun ideas to the table.
+        </p>
+        <p>
+          I know trusting a newbie can be a leap but with my curiosity,
+          dedication, and endless enthusiasm, I promise to grow into the kind of
+          designer you’ll be proud to say you took a chance on.
+        </p>
+      </div>
+    </div>
+
+    <!-- bottom-right “XOXO” doodle -->
+    <img src="./Assets/pg12 xoxo.png" alt="" class="decor bottom-right" />
+  </section>
+
+
+
+  <footer class="site-footer">
+  <p></p>
+  </footer>
+
+
+  <script src="index.js"></script>
+  <!-- <script src="nav-scroll.js"></script>
+  <script src="scroll-trigger.js"></script> -->
+
+</body>
+
+</html>

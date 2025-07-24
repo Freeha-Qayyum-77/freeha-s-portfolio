@@ -1,0 +1,1191 @@
+/* Font faces for Gistesy (replace with actual font if available) */
+@font-face {
+  font-family: "Gistesy";
+  src: url("Assets/Gistesy.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fdf6f0;
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  color: #333333;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overflow-x: hidden;
+}
+
+.navbar {
+  background: #333333;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 80px;
+  font-size: 1rem;
+}
+
+.subtitle {
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+.nav-links a:hover {
+  color: #c0b7ac;
+  text-shadow: 0 2px 8px rgba(192, 183, 172, 0.2);
+}
+/* .nav-links li {
+  cursor: pointer;
+  transition: color 0.3s;
+  font-family: "Glacial Indifference", Arial, sans-serif;
+}
+
+.nav-links li:hover {
+  color: #c0b7ac;
+  text-shadow: 0 2px 8px #c0b7ac33;
+} */
+
+/* ========== HERO FINAL FIX ========== */
+.hero {
+  position: relative;
+  background: linear-gradient(180deg, #fdf6f0 60%, #e9e2d8 100%);
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* padding: 0rem 2rem 4rem; */
+  text-align: center;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 650px;
+  max-width: 88vw;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 32px #c0b7ac55);
+  transition: transform 0.4s cubic-bezier(0.4, 2, 0.6, 1), filter 0.4s;
+  z-index: 2;
+  position: relative;
+  margin-top: 0.5rem;
+}
+
+.hero-img:hover {
+  transform: scale(1.04) rotate(-2deg);
+  filter: drop-shadow(0 16px 48px #c0b7ac99);
+}
+
+.portfolio-title {
+  font-family: "Playfair Display", serif;
+  font-size: 10rem;
+  font-weight: 700;
+  color: #c0b7ac;
+  position: absolute;
+  top: 45%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+  pointer-events: none;
+  white-space: nowrap;
+  letter-spacing: 6px;
+  text-align: center;
+}
+
+.gistesy {
+  font-family: "Gistesy", "Dancing Script", cursive;
+  font-size: 5rem;
+  color: #2c2c2c;
+  position: absolute;
+  top: 20%;
+  right: 20%;
+  z-index: 3;
+}
+
+/* Arrow position fix */
+.arrow {
+  position: absolute;
+  top: 14%;
+  left: 16%;
+  width: 520px;
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 1rem 1rem;
+  }
+
+  .hero-img {
+    width: 90vw;
+  }
+
+  .portfolio-title {
+    font-size: 4rem;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .gistesy {
+    font-size: 2.8rem;
+    top: 12%;
+    right: 10%;
+  }
+
+  .arrow {
+    width: 250px;
+    top: 16%;
+    left: 10%;
+  }
+}
+
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 10px 20px;
+  }
+
+  .subtitle {
+    text-align: center;
+    width: 100%;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+
+  .hamburger {
+    display: block;
+    position: absolute;
+    right: 20px;
+    top: 7px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #333;
+    padding: 10px 0;
+    margin-top: 10px;
+    border-top: 1px solid #555;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    text-align: center;
+    padding: 12px 0;
+    width: 100%;
+    font-size: 1rem;
+    border-top: 1px solid #444;
+  }
+}
+
+.subtitle {
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  color: #fff;
+  letter-spacing: 1px;
+  font-size: 1rem;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Responsive: hide or reposition on small screens */
+@media (max-width: 768px) {
+  .subtitle {
+    font-size: 0.85rem;
+    white-space: normal;
+    text-align: center;
+    padding-top: 10px;
+    order: 1;
+    width: 100%;
+  }
+}
+
+/* About section */
+
+.about-section {
+  padding: 4rem 2rem;
+  background: #2f2f2f;
+  color: #fdf6f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  /* animation: fadeInUp 1s ease forwards; */
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* change from space-between */
+  gap: 5rem;
+  max-width: 1300px;
+  width: 100%;
+  flex-wrap: wrap;
+  text-align: left;
+  padding: 0 2rem; /* optional: keeps it away from edges */
+}
+
+.about-text {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+}
+
+.hello-heading {
+  font-family: "Gistesy", "Dancing Script", cursive;
+  font-size: 3.5rem;
+  margin: 0;
+}
+
+.name-heading {
+  font-family: "Montserrat", sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 1rem 0;
+}
+
+.about-paragraph {
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-top: 1rem;
+}
+
+.about-image {
+  position: relative;
+  flex: 1;
+  min-width: 300px; /* instead of 650px */
+  max-width: 450px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-image img:first-child {
+  width: 100%;
+  border-radius: 1rem;
+  max-width: 450px;
+  box-shadow: 0 8px 32px #00000044;
+}
+
+.doodle {
+  position: absolute;
+  width: 100px;
+}
+
+.heart {
+  top: 247px;
+  right: -50px;
+}
+
+.camera {
+  top: 287px;
+  left: -43px;
+}
+
+.ribbon {
+  top: -44px;
+  right: -39px;
+}
+
+.brick-deco {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 550px;
+  z-index: 1;
+  opacity: 0.9;
+}
+
+.about-section {
+  position: relative; /* needed to position brick inside */
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-image {
+    margin-top: 2rem;
+  }
+}
+
+
+/*Education & Experience Section (no CSS vars)*/
+
+/* 1. Section wrapper */
+.edu-exp-section {
+  background: #fdf6f0;         /* light orange */
+  color: #333333;              /* dark gray text */
+  padding: 2rem;               /* was var(--space-lg) */
+  position: relative;
+  overflow: hidden;
+  min-height: 80vh;
+}
+
+/* 2. Corner décor */
+.edu-exp-section .corner {
+  position: absolute;
+  width: 200px;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+}
+.top-left     { top: -20px; left: -30px; }
+.bottom-right { bottom: -20px; right: -20px; }
+
+/* 3. Main grid */
+.edu-exp-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;                    /* was var(--space-lg) */
+}
+@media (max-width: 768px) {
+  .edu-exp-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 4. EDUCATION block */
+.edu-box {
+  position: relative;
+  z-index: 2;
+  margin: 120px 0 0 160px;      /* slide into the arc */
+}
+.edu-box .section-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  color: #333333;               /* was var(--bg-dark) */
+  margin: 0 0 1rem;
+  animation: slideIn 0.6s cubic-bezier(0.25,0.8,0.25,1) both;
+}
+.edu-year,
+.edu-title {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 1.5rem 0 0;
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both;
+}
+.edu-year {
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  font-size: 1.25rem;
+  animation-delay: 0.1s;
+}
+.edu-title {
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  animation-delay: 0.2s;
+}
+.edu-subtitle {
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  font-style: italic;
+  font-size: 1rem;
+  color: #8f7f75;               /* was var(--text-mid) */
+  margin: 0.5rem 0 0 calc(1.5rem + 6.6rem);
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both;
+  animation-delay: 0.3s;
+}
+
+/* 5. EXPERIENCE block */
+.exp-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.78rem;                 /* was var(--gap) */
+  margin: 0;
+}
+.exp-box .section-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  color: #333333;               /* was var(--bg-dark) */
+  margin: 0 0 1rem;
+}
+
+/* 6. Each job entry */
+.exp-text {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 2rem;             /* fixed gutter */
+  row-gap: 0.1rem;              /* tight stack */
+  align-items: start;
+}
+.exp-text .exp-year {
+  grid-column: 1;
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  font-size: 1.25rem;
+  color: #333333;               /* was var(--text-main) */
+  margin: 0;
+}
+.exp-text p:nth-of-type(2) {
+  grid-column: 2;
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #333333;
+  margin: 0;
+}
+.exp-text p:nth-of-type(2) em {
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1rem;
+  color: #8f7f75;               /* mid-tone */
+}
+.exp-text .role {
+  grid-column: 2;
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  font-size: 1rem;
+  color: #333333;
+  margin: 0;
+}
+
+/* 7. Icons */
+.icon-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon-img {
+  width: 300px;                   /* was var(--icon-size) */
+  max-width: 100%;
+  height: auto;
+  transition: transform 0.4s ease,
+              opacity   0.4s ease;
+}
+.icon-img:hover {
+  transform: scale(1.05) rotate(2deg);
+  opacity: 0.8;
+}
+/* ——— EDU & EXP: initial hidden state ——— */
+.edu-exp-section .section-heading,
+.edu-exp-section .edu-year,
+.edu-exp-section .edu-title,
+.edu-exp-section .edu-subtitle,
+.edu-exp-section .exp-box .section-heading,
+.edu-exp-section .exp-text .exp-year,
+.edu-exp-section .exp-text p:nth-of-type(2),
+.edu-exp-section .exp-text .role {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* ——— When .in-view is present on the section ——— */
+
+/* 1) Slide in both headings */
+.edu-exp-section.in-view .edu-box .section-heading,
+.edu-exp-section.in-view .exp-box .section-heading {
+  opacity: 1;
+  transform: translateY(0);
+  animation: slideIn 0.6s cubic-bezier(0.25,0.8,0.25,1) both 0s;
+}
+
+/* 2) Staggered fadeUp for EDUCATION lines */
+.edu-exp-section.in-view .edu-year {
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both 0.1s;
+}
+.edu-exp-section.in-view .edu-title {
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both 0.2s;
+}
+.edu-exp-section.in-view .edu-subtitle {
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both 0.3s;
+}
+
+/* 3) Staggered fadeUp for EXPERIENCE entries */
+.edu-exp-section.in-view .exp-text .exp-year {
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both 0.1s;
+}
+.edu-exp-section.in-view .exp-text p:nth-of-type(2) {
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both 0.2s;
+}
+.edu-exp-section.in-view .exp-text .role {
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both 0.3s;
+}
+
+/* ——— Reuse your existing keyframes ——— */
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to   { opacity: 1; transform: translateY(0);      }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+/* 8. Animations */
+/* @keyframes slideIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to   { opacity: 1; transform: translateY(0);      }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0);    }
+} */
+
+/* 2. Section wrapper */
+.skills-section {
+  background: #2f2f2f;
+  min-height: 80vh;            /* make section at least 80% of viewport */
+  display: flex;               /* use flex to center content vertically */
+  align-items: center;         /* vertical centering */
+  justify-content: center;     /* horizontal centering of the grid */
+  padding: 4rem 2rem;          /* adjust as needed */
+  position: relative;
+  overflow: hidden;
+}
+
+/* 3. Corner décor */
+.skills-section .corner {
+  position: absolute;
+  width: 450px;
+  height: auto;
+  pointer-events: none;
+  z-index: 1;
+}
+.skills-section .top-left { top: -20px; left: -20px; }
+.skills-section .bottom-right { bottom: -20px; right: -20px; }
+
+/* 4. Grid layout */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  max-width: 1200px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 5. Box styles */
+.skills-box,
+.tech-box {
+  background: #c0b7ac;      /* pastel gray-orange */
+  border-radius: 1.5rem;    /* formerly var(--radius) */
+  padding: 2rem;            /* formerly var(--space-lg) */
+  position: relative;       /* keep above corner SVGs */
+  z-index: 2;
+}
+
+/* 6. Headings */
+.skills-box .section-heading,
+.tech-box .section-heading {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 2.5rem;
+  color: #333333;           /* dark gray text */
+  margin: 0 0 1rem 0;
+}
+
+/* 7. Lists */
+.skills-box ul,
+.tech-box ul {
+  list-style: disc inside;
+  margin: 0;
+  padding: 0;
+}
+.skills-box li,
+.tech-box li {
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  font-size: 1rem;
+  color: #333333;
+  margin: 0.5rem 0;
+}
+
+/* ——————————————————————————————
+   PROJECTS SECTION
+   —————————————————————————————— */
+
+/* ========== Projects Section ========== */
+.projects-section {
+  background: #2f2f2f;
+  padding: 4rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Pill-style heading */
+.projects-section .projects-heading {
+  display: inline-block;
+  margin: 0 auto 2rem;
+  padding: 0.3rem 3rem;
+  background: #fdf6f0;
+  color: #333;
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  border-radius: 2rem;
+  text-align: center;
+}
+
+/* Grid: by default a single column on mobile */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  justify-items: center;
+}
+
+/* Two-column on tablet */
+@media (min-width: 600px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop: 4 equal columns, then span the 3rd card across two */
+@media (min-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .projects-grid .project-card:nth-child(3) {
+    grid-column: span 2;
+  }
+}
+
+/* Card base: hidden + shifted down */
+.project-card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Once .in-view is toggled, fade up in a staggered fashion */
+.projects-section.in-view .project-card {
+  opacity: 1;
+  transform: translateY(0);
+}
+.projects-section.in-view .project-card:nth-child(1) { transition-delay: 0.1s; }
+.projects-section.in-view .project-card:nth-child(2) { transition-delay: 0.2s; }
+.projects-section.in-view .project-card:nth-child(3) { transition-delay: 0.3s; }
+
+/* Image and title styling */
+.project-card img {
+  width: 100%;
+  border-radius: 1rem;
+  display: block;
+}
+.project-title {
+  margin-top: 0.5rem;
+  font-family: "Glacial Indifference", Arial, sans-serif;
+  font-size: 1rem;
+  color: #fdf6f0;
+  text-align: center;
+}
+
+/* 1) Hide by default */
+#about,
+.skills-section,
+.edu-exp-section,
+.projects-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+/* 2) When scrolled into view, animate in */
+#about.in-view,
+.skills-section.in-view,
+.edu-exp-section.in-view,
+.projects-section.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ——— Project Detail Section ——— */
+
+
+/* ——— Project Detail Section ——— */
+.project-detail-section {
+  /* light orange bg & section‐level grid */
+  background: #fdf6f0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  position: relative;
+  padding: 4rem 2rem;
+  overflow: hidden;
+  min-height: 65vh;
+}
+
+/* — text lives in the left column — */
+.project-info {
+  grid-column: 1;
+}
+
+/* — screenshots live in the right column — */
+.project-mocks {
+  grid-column: 2;
+  text-align: right;
+}
+
+/* — numbering + title + copy — */
+.project-number {
+  font-family: "Glacial Indifference", sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #333;
+}
+.project-title-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  color: #333;
+  margin: 0.5rem 0;
+}
+.project-description {
+  font-family: "Glacial Indifference", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* — Behance link button — */
+.btn.live-link {
+  display: inline-block;
+  background: #c0b7ac;
+  color: #333;
+  font-family: "Glacial Indifference", sans-serif;
+  font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.btn.live-link:hover {
+  background: #b0a39a;
+}
+
+/* — mockup styling — */
+.project-mock {
+  width: 100%;
+  max-width: 900px;
+}
+
+/* — spring doodles behind the scene — */
+.decor.spring {
+  position: absolute;
+  width: 200px;
+  pointer-events: none;
+  z-index: 1;
+}
+.decor.spring.top-left    { top: -10px; left: -10px; }
+.decor.spring.bottom-right { bottom: -10px; right: -10px; }
+
+/* — mobile fallback: stack into one column — */
+@media (max-width: 768px) {
+  .project-detail-section {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .project-mocks {
+    margin-top: 2rem;
+  }
+  .project-mock {
+    max-width: 80%;
+    margin: 0 auto;
+  }
+}
+
+/* Hide the project info & mocks until the section is “in-view” */
+.project-detail-section .project-info,
+.project-detail-section .project-mocks {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Once the section has .in-view, fade them in with a tiny stagger */
+.project-detail-section.in-view .project-info {
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both 0.1s;
+}
+
+.project-detail-section.in-view .project-mocks {
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both 0.3s;
+}
+
+/* re-use your existing keyframes */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+/* Graphics Details */
+
+/* ——— Graphics Section ——— */
+.graphics-details {
+  background: #2f2f2f;      /* match your dark page bg */
+  padding: 4rem 2rem;       /* space around */
+  text-align: center;       /* fallback centering for text */
+}
+
+/* — Title row: stars + heading — */
+.graphics-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;                /* space between star/heading/star */
+  margin-bottom: 2rem;
+}
+.graphics-title img {
+  width: 39px;              /* or whatever fits */
+  height: auto;
+}
+.graphics-heading {
+  font-family: "Dancing Script", cursive; /* or your script font */
+  font-size: 4.5rem;
+  color: #fdf6f0;
+  margin: 0;
+}
+
+/* — Pictures row — */
+.graphics-pictures {
+  display: flex;
+  flex-wrap: wrap;          /* wrap to next line on small screens */
+  justify-content: center;
+  padding-top: 60px;
+  column-gap: 220px; 
+  row-gap: 90px;             /* gutter between images */
+}
+.graphics-pictures img {
+  max-width: 330px;         /* unify all thumbnails */
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;    /* rounded corners */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+.graphics-pictures img:hover {
+  transform: scale(1.05);
+}
+
+/* ——— Graphics section ——— */
+
+/* 0) Hide all thumbnails until .in-view */
+.graphics-details .graphics-pictures img {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* 1) When the section gets .in-view, run fadeUp on each thumb */
+.graphics-details.in-view .graphics-pictures img {
+  animation: fadeUp 0.6s cubic-bezier(0.25,0.8,0.25,1) both;
+}
+
+/* 2) Staggered delays */
+.graphics-details.in-view .graphics-pictures img:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.graphics-details.in-view .graphics-pictures img:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.graphics-details.in-view .graphics-pictures img:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.graphics-details.in-view .graphics-pictures img:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.graphics-details.in-view .graphics-pictures img:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+/* you already have these keyframes elsewhere, but just in case: */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+/* facts */
+
+.facts-section {
+  position: relative;
+  background: #2f2f2f;
+  color: white;
+  padding: 4rem 2rem;
+  overflow: hidden;
+  min-height: 80vh;
+}
+
+/* heading */
+.facts-heading {
+  font-family: "Dancing Script", cursive;
+  font-size: 3.5rem;
+  text-align: center;
+  position: relative;
+  margin-bottom: 4rem;
+}
+.facts-hearts {
+  position: absolute;
+  top: 50%;
+  right: -80px;
+  width: 160px;
+  transform: translateY(-50%);
+  opacity: 0;
+  animation: fadeIn 0.8s ease-out 0.2s both;
+}
+
+/* base fact styling */
+.fact {
+  position: absolute;
+  max-width: 200px;
+  opacity: 0;
+  animation: fadeIn 0.8s ease-out both;
+}
+.fact-icon {
+  width: 48px;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* rotating helpers */
+.rotate-pos { transform: rotate(12deg); display: inline-block; }
+.rotate-neg { transform: rotate(-18deg); display: inline-block; }
+.rotate-small { transform: rotate(5deg); display: inline-block; }
+.oval {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border: 2px solid #e6c75f;
+  border-radius: 999px;
+  font-family: "Glacial Indifference", sans-serif;
+  background: rgba(0,0,0,0.1);
+}
+
+/* individual positions & delays */
+.fact1 { top: 15%; left: 8%;  animation-delay: 0.3s; }
+.fact2 { top: 25%; left: 42%; animation-delay: 0.5s; }
+.fact3 { top: 20%; right: 10%; animation-delay: 0.7s; }
+.fact4 { top: 45%; left: 55%; animation-delay: 0.9s; }
+.fact5 { bottom: 25%; left: 12%; animation-delay: 1.1s; }
+.fact6 { bottom: 20%; right: 15%; animation-delay: 1.3s; }
+.fact7 { bottom: 10%; left: 35%; animation-delay: 1.5s; }
+.fact8 { top: 55%; left: 30%; animation-delay: 1.7s; }
+
+/* fadeIn keyframe */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0);     }
+}
+
+
+/* ——— Thank You Section ——— */
+.thankyou-section {
+  position: relative;
+  background: #fdf6f0;
+  padding: 4rem 2rem;
+  overflow: hidden;
+  min-height: 70vh;
+  box-sizing: border-box;
+}
+
+/* layout: two columns */
+.thankyou-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 2rem;
+}
+
+/* LEFT: image + contact */
+.thank-image {
+  position: relative;
+  text-align: center;
+}
+
+/* circular profile shot */
+.profile-pic {
+  width: 300px;
+  max-width: 80vw;
+  height: auto;
+  /* border-radius: 50%; */
+  display: block;
+  margin: 0 auto;
+  /* box-shadow: 0 8px 24px rgba(0,0,0,0.1); */
+}
+
+/* small doodles around the photo */
+.decor {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+}
+/* .left-stars {
+  top: 10%;
+  left: -15%;
+  width: 60px;
+}
+.right-star {
+  bottom: 15%;
+  right: -10%;
+  width: 50px;
+} */
+
+/* contact info under photo */
+.contact-info {
+  margin-top: 1.5rem;
+}
+.contact-info h3 {
+  font-family: "Glacial Indifference", sans-serif;
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem;
+  color: #333;
+}
+.contact-info a {
+  font-family: "Glacial Indifference", sans-serif;
+  font-size: 1rem;
+  color: #c17f43;
+  text-decoration: none;
+}
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* RIGHT: thank-you text */
+.thank-text h2 {
+  font-family: "Dancing Script", cursive;
+  font-size: 3.5rem;
+  margin: 0 0 1rem;
+  color: #2c2c2c;
+}
+.thank-text p {
+  font-family: "Glacial Indifference", sans-serif;
+  line-height: 1.6;
+  font-size: 1rem;
+  color: #333;
+  margin: 0 0 1rem;
+}
+
+/* top-right scribble */
+.decor.top-right {
+  top: -20px;
+  right: -20px;
+  width: 200px;
+}
+
+/* bottom-right XOXO doodle */
+.decor.bottom-right {
+  bottom: 60px;
+  right: 5%;
+  width: 180px;
+}
+
+/* responsive: stack on narrow screens */
+@media (max-width: 768px) {
+  .thankyou-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .thank-text {
+    margin-top: 2rem;
+  }
+  .decor.top-right,
+  .decor.bottom-right,
+  .left-stars,
+  .right-star {
+    display: none; /* hide doodles on small */
+  }
+}
+
+/* Initially hide */
+.thank-section .section-heading,
+.thank-section .project-info /* or your text containers */ {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* When .in-view is added, animate them in */
+.thank-section.in-view .section-heading {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0s;
+}
+
+.thank-section.in-view .project-info {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.2s;
+}
+
+
+.site-footer {
+  background: #333333;            /* match your dark gray */
+  color: #fdf6f0;                 /* light orange/cream text */
+  text-align: center;
+  padding: 1rem 0;
+  font-family: "Glacial Indifference", sans-serif;
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* Optional: make the year automatic via CSS counter (modern browsers) */
+.site-footer {
+  counter-reset: year 2025;
+}
+.site-footer p::before {
+  content: "© " counter(year) " Freeha Qayyum";
+}
+
+/* Mobile tweak, if you need even smaller text */
+@media (max-width: 480px) {
+  .site-footer {
+    font-size: 0.8rem;
+    padding: 0.75rem 0;
+  }
+}
