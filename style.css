@@ -115,11 +115,11 @@ body {
 
 .gistesy {
   font-family: "Gistesy", "Dancing Script", cursive;
-  font-size: 5rem;
+  font-size: 6.5rem;
   color: #2c2c2c;
   position: absolute;
   top: 20%;
-  right: 20%;
+  right: 40%;
   z-index: 3;
 }
 

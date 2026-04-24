@@ -1,0 +1,133 @@
+
+### 🎯 FINAL AI PROMPT (for an AI app or assistant like ChatGPT, Copilot, or any HTML/CSS generator)
+
+> **Prompt:**
+>
+> Build a fully responsive personal portfolio website using **HTML, CSS, and JavaScript (jQuery)** for a designer named **Freeha Qayyum**. The site consists of 12 aesthetic pages, each following a carefully curated theme of soft light-orange and dark-gray colors, elegant fonts, doodle-style graphics, and mobile responsiveness.
+>
+> #### 💡 Color Theme:
+>
+> * Background colors: `#fdf6f0` (light orange), `#333333` (dark gray)
+> * Text colors: `#c0b7ac` (pastel gray-orange), `#333333` (dark gray), #fdf6f0` (light orange)
+>
+> #### 🔠 Typography:
+>
+> * Gistesy – For headings like “Freeha’s”, “Hello!”
+> * Playfair Display – Section titles (e.g. Portfolio, Skills, Education)
+> * Glacial Indifference – For UI/UX role texts and subheadings
+> * Montserrat – For paragraph body text (regular/bold)
+> * Brittany – Used on Page 9–12 for section titles and "Thank you"
+>
+> #### 📌 Navigation Bar:
+>
+> * Menus: About Me, Experience, Skills, Projects, Contact Me
+> * Use hover effects: smooth color transitions and slight pop effect using CSS + jQuery
+> * Sticky top navigation for desktop, collapsible for mobile
+>
+> #### 🌐 Page-by-Page Details (with attached SVG/image assets):
+>
+> ---
+>
+> **Page 1 (Landing)**
+>
+> * Text:
+>
+>   * “Freeha’s” — Gistesy, dark gray
+>   * “Portfolio” — Playfair Display, pastel gray-orange
+>   * Subtitle: “Graphic Design · UI/UX Design · Frontend Development” — Glacial Indifference
+> * Images:
+>
+>   * Hero image: `pg1 my pic.svg`
+>   * Decorative: `pg1 Arrow.svg`
+> * Add soft gradient in background between text and image
+>
+> ---
+>
+> **Page 2 (About Me)**
+>
+> * Heading: “Hello!” — Gistesy
+> * Subheading: “My Name is Freeha Qayyum” — Bold Montserrat
+> * Paragraph about design skills and sass — Montserrat
+> * Decorative doodles: `pg2 Doodle Heart.svg`, `pg2 Doodle Ribbon.svg`, `pg2 Doodle Camera.svg`
+>
+> ---
+>
+> **Page 3 (Education & Experience)**
+>
+> * Headings: “EDUCATION”, “EXPERIENCE” — Playfair Display
+> * Institutions: UET, Matlay, Devartitect — Bold Glacial Indifference
+> * Roles: Graphic Designer, Internship, Remote Job — Cursive Glacial Indifference
+> * Elements: `pg3 Star.png`, `pg3 clipboard.png`, `pg3 doodlebook.png`, 'pg3 corner circl.png'
+>
+> ---
+>
+> **Page 4 (Skills & Tools)**
+>
+> * Heading: “Skills, Tools & Technology” — Playfair Display
+> * Skills/Tools: Glacial Indifference, dark gray
+> * Curved boxes with pastel gray-orange bg
+> * Page corner doodles: `pg4 top corner element.svg`, `pg4 bottom corner element.svg`
+>
+> ---
+>
+> **Page 5 (Project Gallery)**
+>
+> * Heading: “Projects” — Playfair Display
+> * Add `pg5 mobile screens.svg`
+> * Project titles/captions under each image (as shown in design)
+>
+> ---
+>
+> **Page 6–8 (Project Details)**
+>
+> * `pg6 mobile screens.svg`, `pg6 spring.svg`
+> * `pg7 mobile screens.svg`, `pg8 web screen.svg`
+> * Use fonts and layouts visually matching the PDF
+> * Page 7: Add live link button to Behance project
+>
+> ---
+>
+> **Page 9–10 (Fun Facts + Volunteering)**
+>
+> * Use `pg10 commas.svg` for quote effect
+> * Font for headings: Brittany
+> * Leave `<img src="INSERT_PATH_HERE" />` placeholders for user to fill
+> * Pre-style image container with CSS grid and max height/width
+>
+> ---
+>
+> **Page 11 (Final Message)**
+>
+> * Heading font: Brittany
+> * Text font: Glacial Indifference
+> * Doodles:
+>
+>   * `pg11 doodle camera.svg`
+>   * `pg11 doodle face.svg`
+>   * `pg11 doodle stars.svg`
+>   * `pg11 single star.svg`
+>   * `pg11 action doodle.svg`
+>   * `pg11 yellow doodle circles.svg`
+>
+> ---
+>
+> **Page 12 (Thank You)**
+>
+> * “Thank You” heading — Brittany
+> * Paragraph — Glacial Indifference
+> * Elements:
+>
+>   * `pg12 spring.svg`
+>   * `pg12 star.svg`
+>   * `pg12 stars.svg`
+>   * `pg12 xoxo.svg`
+>
+> ---
+>
+> #### 🎯 Functional Requirements:
+>
+> * Animate scroll between sections with jQuery
+> * Add hover effects on images, links, and project cards
+> * Use semantic HTML5 (`<section>`, `<nav>`, `<footer>`, etc.)
+> * Style all uploaded elements precisely via class names
+> * Make it fully responsive using Flexbox/Grid and media queries
