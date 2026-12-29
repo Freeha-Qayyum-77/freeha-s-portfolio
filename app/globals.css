@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+/* Change a colour here and it changes across the whole site. */
+@theme {
+  --color-maroon: #5a1220;
+  --color-cream: #fffdf8;
+  --color-sky: #bad6f0;
+  --color-lilac: #e6dbf6;
+  --color-mist: #f8f4fd;
+
+  --font-sans: var(--font-figtree), system-ui, sans-serif;
+  --font-display: var(--font-archivo), "Arial Black", sans-serif;
+  --font-script: var(--font-grand-hotel), cursive;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+    scroll-padding-top: 4rem;
+  }
+  body {
+    background: var(--color-cream);
+    color: var(--color-maroon);
+    font-size: 1rem;
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-stretch: 125%;
+    letter-spacing: -0.035em;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Page width and side margins used by every section. */
+@utility shell {
+  width: 100%;
+  max-width: 1160px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+}
+
+@utility h-section {
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+}
+
+/* The wide blue stripes. */
+@utility stripes {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-sky) 0 var(--stripe, 50px),
+    var(--color-cream) var(--stripe, 50px) calc(var(--stripe, 50px) * 2)
+  );
+}
+
+/* Soft patterns that fade out before they reach the text. */
+@utility pattern-edge {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  mask-image: linear-gradient(90deg, #000 0%, transparent 16%, transparent 84%, #000 100%);
+}
+@utility pinstripes {
+  background: repeating-linear-gradient(90deg, #dce9f5 0 2px, transparent 2px 28px);
+}
+@utility dots {
+  background: radial-gradient(circle, #cdb9ea 2.4px, transparent 3px) 0 0 / 28px 28px;
+}
+
+/* The handwritten "project 1" sticker. */
+@utility sticker {
+  font-family: var(--font-script);
+  line-height: 1;
+  -webkit-text-stroke: 10px var(--color-cream);
+  paint-order: stroke fill;
+}
+
+/* A line that grows under a link on hover. */
+@utility line-grow {
+  background: linear-gradient(currentColor, currentColor) 0 calc(100% - 2px) / 0 1.5px no-repeat;
+  transition: background-size 0.35s ease;
+  &:hover,
+  .group:hover & {
+    background-size: 100% 1.5px;
+  }
+}
